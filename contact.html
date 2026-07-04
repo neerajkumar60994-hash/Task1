@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact ApexPlanet through the responsive form, map, and contact information.">
+  <title>ApexPlanet | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ApexPlanet home">
+        <span class="brand-mark">AP</span>
+        <span class="brand-text">ApexPlanet</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Contact Intro -->
+    <section class="page-hero section-pad">
+      <div class="container">
+        <span class="eyebrow">Contact us</span>
+        <h1>Reach out using a clean, responsive contact experience.</h1>
+        <p class="lead">The contact page includes a form, business information cards, an embedded map, and a simple office-hours table for a complete professional layout.</p>
+      </div>
+    </section>
+
+    <!-- Form and Contact Cards -->
+    <section class="section-pad section-alt">
+      <div class="container contact-grid">
+        <form class="contact-form card" action="#" method="post">
+          <h2>Send a message</h2>
+
+          <div class="form-grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your full name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="Your contact number" required>
+            </label>
+            <label class="full-span">
+              <span>Message</span>
+              <textarea name="message" rows="6" placeholder="Tell us about your project" required></textarea>
+            </label>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Submit Inquiry</button>
+        </form>
+
+        <aside class="contact-info">
+          <article class="card info-card contact-card">
+            <h3>Contact Information</h3>
+            <p>Email: hello@apexplanet.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Bengaluru, India</p>
+          </article>
+
+          <article class="card info-card contact-card">
+            <h3>Office Hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday - Friday</td><td>9:00 AM - 6:00 PM</td></tr>
+              <tr><td>Saturday</td><td>10:00 AM - 2:00 PM</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Map and Support -->
+    <section class="section-pad">
+      <div class="container map-grid">
+        <div class="card map-card">
+          <h2>Find us on the map</h2>
+          <iframe
+            title="Google Maps location"
+            src="https://www.google.com/maps?q=Bengaluru%20Karnataka&output=embed"
+            loading="lazy"></iframe>
+        </div>
+
+        <div class="grid cards-2">
+          <article class="card info-card">
+            <h3>Response Time</h3>
+            <p>We aim to reply to all internship and project inquiries within one business day.</p>
+          </article>
+          <article class="card info-card">
+            <h3>Support Channels</h3>
+            <ul class="skills-list">
+              <li>Project inquiries</li>
+              <li>Submission assistance</li>
+              <li>Portfolio feedback</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">AP</span>
+          <span class="brand-text">ApexPlanet</span>
+        </a>
+        <p>Professional internship website built with HTML5 and CSS3.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Follow</h3>
+        <ul class="footer-links social-links">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ApexPlanet Web Development Internship Task-1. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">Top</a>
+</body>
+</html>
